@@ -1,128 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DeveloperPortfolio | [Your Name]</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --border: #334155;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 2rem 1rem;
-    }
-    .container { max-width: 860px; margin: 0 auto; }
-    header {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 2rem;
-      margin-bottom: 1.5rem;
-    }
-    header h1 { font-size: 2rem; color: var(--accent); }
-    header p { color: var(--muted); margin-top: 0.4rem; font-size: 1.05rem; }
-    section {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      margin-bottom: 1.5rem;
-    }
-    h2 { font-size: 1.3rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
-    .badges { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-    .badge {
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      padding: 0.35rem 0.8rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-    .project-card {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.25rem;
-      background: rgba(15, 23, 42, 0.5);
-    }
-    .project-card h3 { color: var(--accent); margin-bottom: 0.4rem; }
-    .project-card p { color: var(--muted); margin-bottom: 0.9rem; }
-    a.btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #0f172a;
-      text-decoration: none;
-      font-weight: 600;
-      padding: 0.5rem 1rem;
-      border-radius: 6px;
-      margin-right: 0.75rem;
-    }
-    a.btn-outline {
-      background: transparent;
-      color: var(--accent);
-      border: 1px solid var(--accent);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> Piyush Thakur – Developer Portfolio</title>
+<meta name="description" content="Portfolio of Piyush Thakur, BCA (AI and Data Science) student at K.R. Mangalam University, batch 2026–2030.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f4; --surface:#ffffff; --ink:#15212c; --muted:#53636f;
+  --line:#cfd8df; --accent:#1f4fd8; --accent-ink:#ffffff;
+  --term-bg:#101c26; --term-ink:#d6e2ea; --term-dim:#7f95a4; --term-hi:#7ee0a8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0e161d; --surface:#15212b; --ink:#e4ecf1; --muted:#9bb0be;
+    --line:#2a3b48; --accent:#7aa2ff; --accent-ink:#0e161d;
+    --term-bg:#0a1117;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+
+header.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center;padding:3.5rem 0 3rem}
+@media (max-width:760px){header.hero{grid-template-columns:1fr;padding-top:2rem}}
+h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.05;margin:0 0 1rem;letter-spacing:-.02em;font-weight:600}
+.hero p.sub{margin:0 0 .35rem;font-size:1.15rem}
+.hero p.batch{margin:0 0 1.5rem;color:var(--muted)}
+.btn{display:inline-block;padding:.65rem 1.1rem;border-radius:6px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:500;margin-right:.5rem}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+
+.term{background:var(--term-bg);color:var(--term-ink);border-radius:8px;font:400 .9rem/1.65 "IBM Plex Mono",ui-monospace,monospace;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.term .bar{padding:.5rem .9rem;color:var(--term-dim);border-bottom:1px solid #22323f;font-size:.8rem}
+.term pre{margin:0;padding:1rem .9rem 1.1rem;white-space:pre-wrap;overflow-x:auto}
+.term .p{color:var(--term-hi)} .term .d{color:var(--term-dim)}
+
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.6rem;margin:0 0 1rem;letter-spacing:-.01em}
+.about{max-width:42rem}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.skills li{padding:.35rem .8rem;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:.95rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.4rem;max-width:36rem}
+.card h3{margin:0 0 .5rem;font-size:1.2rem}
+.card p{margin:0 0 1rem;color:var(--muted)}
+.tags{font:400 .85rem "IBM Plex Mono",monospace;color:var(--muted);margin:0 0 1rem}
+.contact ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>[Your Name]</h1>
-      <p>K.R. Mangalam University, Gurugram &bull; B.Tech CSE (Batch 2026&ndash;2030)</p>
-    </header>
+<div class="wrap">
+  <nav aria-label="Sections">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I am a first-year Computer Science student building a strong foundation in Linux system administration,
-        Bash automation, Git version control, and REST API integration. Passionate about writing clean,
-        well-documented code and automating everyday developer workflows.
-      </p>
-    </section>
+  <header class="hero">
+    <div>
+      <h1>Amit Raturi</h1>
+      <p class="sub">BCA (AI and Data Science), K.R. Mangalam University</p>
+      <p class="batch">Batch 2026–2030</p>
+      <a class="btn" href="#projects">See my project</a>
+      <a class="btn alt" href="#contact">Get in touch</a>
+    </div>
+    <div class="term" role="img" aria-label="Terminal showing whoami output">
+      <div class="bar">amit@ubuntu: ~/DeveloperPortfolio</div>
+<pre><span class="p">$</span> whoamipiyushxmains
+<span class="p">$</span> ls
+<span class="d">Linux  ShellScripts  API  Portfolio  Screenshots</span>
+<span class="p">$</span> ./ShellScripts/sysinfo.sh
+Report generated successfully.</pre>
+    </div>
+  </header>
 
-    <section id="skills">
-      <h2>Technical Skills</h2>
-      <div class="badges">
-        <span class="badge">Linux &amp; CLI</span>
-        <span class="badge">Bash Shell Scripting</span>
-        <span class="badge">Git &amp; GitHub</span>
-        <span class="badge">REST APIs (curl &amp; jq)</span>
-        <span class="badge">Markdown Documentation</span>
-        <span class="badge">HTML5 &amp; CSS3</span>
-        <span class="badge">Python Basics</span>
-      </div>
-    </section>
+  <section id="about">
+    <h2>About me</h2>
+    <p class="about">I am a first-year BCA student specialising in AI and Data Science. This semester I learned the Linux command line, Bash scripting, Git and GitHub, and how to work with REST APIs. I am a member of the Technova Club at my university, where I helped coordinate a Treasure Hunt event at an Ideathon. Next I want to build data projects in Python.</p>
+  </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="project-card">
-        <h3>DeveloperPortfolio</h3>
-        <p>
-          End-to-end Beginner Developer Ecosystem Portfolio featuring Linux hardware documentation,
-          automated Bash system reporting and compressed backup scripts, REST API data pipelines with
-          <code>curl</code> and <code>jq</code>, and a structured career roadmap.
-        </p>
-        <a class="btn" href="https://github.com/yourusername/DeveloperPortfolio" target="_blank" rel="noopener">
-          View on GitHub
-        </a>
-      </div>
-    </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>Linux</li><li>Bash scripting</li><li>Git</li><li>GitHub</li>
+      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+      <li>REST APIs</li><li>curl and jq</li><li>Markdown</li>
+    </ul>
+  </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub Profile</a>
-      <a class="btn btn-outline" href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn Profile</a>
-    </section>
-  </div>
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="card">
+      <h3>DeveloperPortfolio</h3>
+      <p>My capstone repository: system documentation from Linux commands, two Bash automation scripts, GitHub and JSONPlaceholder API data, my resume, and a learning roadmap.</p>
+      <p class="tags">Linux, Bash, Git, REST API, Markdown</p>
+      <a class="btn" href="https://github.com/amit14-sh/DeveloperPortfolio">View on GitHub</a>
+    </article>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>GitHub: <a href="https://github.com/piyushxmains">github.com/piyushxmains</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/piyush-thakur-8a77b6430">linkedin.com/in/piyush-thakur-8a77b6430</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Piyush Thakur</footer>
+</div>
 </body>
 </html>
