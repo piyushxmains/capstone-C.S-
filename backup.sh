@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Author: [Your Name] ([Your Roll Number])
+# Author: Piyush Thakur 2601201026
 # Description: Creates a timestamped compressed backup archive of a target folder.
 
 if [ -z "$1" ]; then
