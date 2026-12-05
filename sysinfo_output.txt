@@ -1,0 +1,1 @@
+# Run ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt on your Linux machine to capture live output.

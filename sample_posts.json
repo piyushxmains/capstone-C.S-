@@ -1,0 +1,9 @@
+[
+  {
+    "_note": "Replace this file by running: curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json",
+    "userId": 1,
+    "id": 1,
+    "title": "Sample JSONPlaceholder Post",
+    "body": "Run curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json to fetch all 100 posts."
+  }
+]
