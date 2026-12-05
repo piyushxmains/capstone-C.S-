@@ -1,9 +1,13 @@
 # DeveloperPortfolio — Beginner Developer Ecosystem Portfolio
 
 **Student:** Piyush Thakur
+
 **Roll Number:** 2601201037
+
 **Course:** Computer Fundamentals & Career Pathways (CSE103)  
+
 **University:** K.R. Mangalam University, Gurugram  
+
 **GitHub:**  https://github.com/piyushxmains
 
 **LinkedIn:** https://www.linkedin.com/in/piyush-thakur-8a77b6430
